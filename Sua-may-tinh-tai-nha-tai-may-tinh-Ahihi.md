@@ -1,6 +1,6 @@
 # Sửa máy tính tại nhà
 ## Dịch vụ sẳ máy tính của chúng tôi
-[Sửa máy tính tại nhà](http://www.suamaytinhahihi.com/) là dịch vụ **sửa máy tính chuyên nghiệp tại Hà Nội** với kinh nghiệm nhiều năm, Ahihi cung cấp các dịch vụ sau:
+[Sửa máy tính tại nhà](https://suamaytinhahihi.com) là dịch vụ **sửa máy tính chuyên nghiệp tại Hà Nội** với kinh nghiệm nhiều năm, Ahihi cung cấp các dịch vụ sau:
 * Cài đặt, gỡ lỗi phần mềm máy tính.
 * Cài đặt hệ điều hành Windows, Mac OS, Ubuntu bằng bản iso chuẩn.
 * Bán linh kiện, phụ kiện máy tính. Tư vấn nâng cấp thay thế linh kiện.
@@ -20,5 +20,5 @@
 Sửa máy tính tại nhà Hà Nội
 Sửa laptop Hà Nội
 Lắp ráp máy tính theo yêu cầu<br/>
-Chi tiết tại: http://www.suamaytinhahihi.com/
+Chi tiết tại: suamaytinhahihi.com
 <br/>Facebook: https://facebook.com/suamaytinhAhihi/
