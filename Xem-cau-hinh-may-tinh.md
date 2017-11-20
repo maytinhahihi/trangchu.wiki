@@ -58,4 +58,4 @@ Kết
 Vậy là Máy tính Ahihi đã hướng dẫn xong cho các bạn cách xem cấu hình máy tính kèm theo những phần mềm để kiểm tra. Nếu có bất kỳ thắc mắc nào các bạn để lại bình luận bên dưới chúng tôi sẽ giải đáp.
 
 Hãy liên hệ với Máy tính Ahihi để sử dụng dịch vụ sửa máy tính tại nhà với chất lượng tốt nhất!<br/>
-Nguồn: [xem cau hinh may tinh](https://suamaytinhahihi.com/xem-cau-hinh-may-tinh.html)
+Nguồn: https://suamaytinhahihi.com/xem-cau-hinh-may-tinh.html
